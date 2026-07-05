@@ -1,0 +1,28 @@
+# Virtual environment
+.venv/
+venv/
+ENV/
+env/
+
+# Python cache
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Large files in outputs directory
+outputs/**/*.pkl
+outputs/*.pkl
+outputs/**/*.npy
+outputs/*.npy
+outputs/**/*.log
+outputs/*.log
+
+# Specific large LDA subfolders
+outputs/lda/
+outputs/lda_2010_2020/
+outputs/lda_2010_2020_tuned/
+
+# User logs
+*.log
+*.zip

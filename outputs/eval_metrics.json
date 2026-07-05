@@ -1,0 +1,24 @@
+{
+  "topic_JSD_mean": 0.4444964633374643,
+  "topic_JSD_std": 0.031601781735320286,
+  "topic_Cosine_mean": 0.5369572578628998,
+  "topic_Cosine_std": 0.05708507890326049,
+  "Recall@5": 0.00019411902566766236,
+  "Recall@10": 0.0025871072100540782,
+  "Recall@20": 0.00408688151638814,
+  "MRR": 0.009550943853430229,
+  "AUC-ROC": 0.6419483212169689,
+  "hawkes_coherence_metric": "c_npmi",
+  "hawkes_coherence_mean": -0.018444832422075143,
+  "hawkes_coherence_std": 0.0003890793877926897,
+  "hawkes_coherence_by_bin": {
+    "2018-2019": -0.01798566031221715,
+    "2019-2020": -0.018411844896546924,
+    "2020-2021": -0.01893699205746135
+  },
+  "pred_actual_year": 2020,
+  "pred_actual_topn": 30,
+  "pred_actual_jsd": 0.3511167009832608,
+  "pred_actual_cosine": 0.6878308813047742,
+  "pred_actual_topn_overlap": 0.3
+}

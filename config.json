@@ -1,0 +1,30 @@
+{
+  "dataset_name": "Ahren09/SciEvo",
+  "year_min": 2010,
+  "year_max": 2019,
+  "min_abstract_len": 50,
+  "subject_tags": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CL",
+    "cs.CV",
+    "cs.IR",
+    "stat.ML"
+  ],
+  "K": 20,
+  "lda_passes": 20,
+  "no_below": 10,
+  "no_above": 0.7,
+  "keep_n": 8000,
+  "citation_weight": 1.0,
+  "weibull_k": 1.5,
+  "weibull_lam": 2.0,
+  "epochs": 30,
+  "batch_size": 64,
+  "lr": 0.01,
+  "grad_clip": 1.0,
+  "min_history": 3,
+  "lda_save_dir": "./outputs/lda_cs_2010_2019",
+  "model_save_path": "./outputs/hawkes_model_cs_2010_2019.pkl",
+  "data_save_path": "./outputs/processed_data_cs_2010_2019.pkl"
+}
